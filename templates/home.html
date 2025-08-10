@@ -1,0 +1,135 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DingDong Airline Service</title>
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="{% static 'myStyle.css' %}">
+    <!-- date selector -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+</head>
+<body>
+<h1>DingDong Airline</h1>
+<h3>A highly specialized point-to-point air-shuttle service in Dairy Flat   --by Hongtao Liu 24010936</h3>
+<img src="{% static 'sj30.jpg' %}">
+<!-- Search flight section -->
+<section>
+    <h2>Search Flights</h2>
+    <div class="search_section">
+        <div class="search_row">
+            <div class="search_box">
+                <label>From:</label>
+                <select id="from_selector">
+                    <option value="">-- Select --</option>
+                </select>
+            </div>
+            <div class="search_box">
+                <label>To:</label>
+                <select id="to_selector">
+                    <option value="">-- Select --</option>
+                </select>
+            </div>
+            <div class="search_box">
+                <label>Date:</label>
+                <input type="text" id="date_selector" placeholder="Select dates">
+            </div>
+        </div>
+        <div class="search_button_row">
+            <button onclick="searchFlights()">Search</button>
+        </div>
+    </div>
+</section>
+
+<!-- flight search result display-->
+<table id="flight_table">
+    <thead>
+    <tr>
+        <th>Flight #</th>
+        <th>From</th>
+        <th>To</th>
+        <th>Departure</th>
+        <th>Arrival</th>
+        <th>Duration</th>
+        <th>Remaining</th>
+        <th>Price</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+<p id="limit_note"></p>
+
+<!-- booking information display-->
+<div id="booking_form" style="display:none;">
+    <h2>Book Flight:</h2>
+    <h3><span id="selected_flight"></span></h3>
+    <label>Title:
+        <select id="title_input">
+            <option>Mr</option>
+            <option>Mrs</option>
+            <option>Ms</option>
+            <option>Miss</option>
+        </select>
+    </label><br>
+    <label>First Name:
+        <input type="text" id="first_input" required/>
+    </label><br>
+    <label>Last Name:
+        <input type="text" id="last_input" required/>
+    </label><br>
+    <label>Gender:
+        <select id="gender_input">
+            <option value="m">Male</option>
+            <option value="f">Female</option>
+        </select>
+    </label><br>
+    <label>Email:
+        <input type="email" id="email_input" required/>
+    </label><br><br>
+    <p id="booking_message"></p>
+    <button onclick="confirmBooking()">Confirm Booking</button>
+    <button onclick="closeBookingForm()">Cancel</button>
+</div>
+
+<!-- manage booking section -->
+<section>
+    <h2>Manage Booking</h2>
+    <div class="search_section">
+        <div class="search_row">
+            <div class="search_box">
+                <label>Email:
+                    <input type="email" id="manage_email"/>
+                </label>
+            </div>
+            <div class="search_box">
+                <label>Reference:
+                    <input type="text" id="manage_reference"/>
+                </label>
+            </div>
+        </div>
+        <div class="search_button_row">
+            <button onclick="manageBooking()">Search</button>
+        </div>
+        <p id="manage_message"></p>
+    </div>
+</section>
+<!-- Invoice display -->
+<div id="invoice_section" style="display:none;">
+    <p id="success_message"></p>
+    <h2>Booking Invoice</h2>
+    <p><strong>Reference:</strong> <span id="invoice_reference"></span></p>
+    <p><strong>Name:</strong> <span id="invoice_name"></span></p>
+    <p><strong>Email:</strong> <span id="invoice_email"></span></p>
+    <p><strong>Flight:</strong> <span id="invoice_flight"></span></p>
+    <p><strong>From:</strong> <span id="invoice_from"></span></p>
+    <p><strong>To:</strong> <span id="invoice_to"></span></p>
+    <p><strong>Departure:</strong> <span id="invoice_departure"></span></p>
+    <p><strong>Arrival:</strong> <span id="invoice_arrival"></span></p>
+    <p><strong>Duration:</strong> <span id="invoice_duration"></span></p>
+    <p><strong>Price:</strong> <span id="invoice_price"></span> NZD</p>
+</div>
+<script src="{% static 'myScript.js' %}"></script>
+</body>
+</html>

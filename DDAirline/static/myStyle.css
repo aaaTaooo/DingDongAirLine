@@ -1,0 +1,157 @@
+/*General page body*/
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #e2f7ff;
+    color: #013e21;
+}
+
+/*titles*/
+h1 {
+    font-size: 80px;
+}
+
+h1,h3 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    border-bottom: 2px solid #9fedc8;
+    padding-bottom: 5px;
+}
+/*image*/
+img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    width: 800px;
+    border-radius: 10px;
+    margin: 0 auto 20px;
+}
+
+/*searching box and manage booking section css*/
+section {
+    margin-bottom: 40px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.search_section {
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* input boxes row*/
+.search_row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    font-size: 24px;
+}
+
+/* search button row */
+.search_button_row {
+    display: flex;
+    justify-content: center;
+}
+
+/* input box positioning */
+.search_box {
+    display: flex;
+    flex-direction: column;
+}
+
+.search_box label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+label {
+    display: block;
+    margin: 10px 0;
+}
+
+/* input box styling */
+select,
+input {
+    min-width: 150px;
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    height: 38px;
+    box-sizing: border-box;
+}
+
+/*Button styling*/
+button {
+    background-color: #9fedc8;
+    padding: 12px 42px;
+    margin-top: 10px;
+    color: #013e21;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-radius: 5px;
+    font-size: 18px;
+}
+button:hover {
+    background-color: #52e49c;
+}
+
+/* Flights search table styling */
+#flight_table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#flight_table th, #flight_table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+#flight_table th {
+    background-color: #9fedc8;
+    color: #013e21;
+}
+
+#flight_table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* booking form & invoice styling */
+#booking_form, #invoice_section {
+    background-color: #ffffff;
+    border: 1px solid #9fedc8;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* message display styling */
+#manage_message, #booking_message, #limit_note, #success_message {
+    color: red;
+    margin: 10px auto;
+    text-align: center;
+    font-size: 18px;
+    background-color: #fff2f2;
+    border-radius: 8px;
+}
